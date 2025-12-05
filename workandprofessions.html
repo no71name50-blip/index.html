@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work and Professions — Work and Professions</title>
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--accent:#0b6cff;--text:#1b2430;--muted:#667085}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg); color:var(--text);line-height:1.5}
+    header{background:linear-gradient(90deg, #ffffffcc, #f0f6ff);border-bottom:1px solid #e6eefc}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    .nav{display:flex;gap:12px;align-items:center}
+    .brand{font-weight:700;font-size:18px;color:var(--accent)}
+    nav a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:8px}
+    nav a.active, nav a:hover{background:#eef4ff;color:var(--accent)}
+    main{padding:28px 0}
+    .card{background:var(--card);border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.06);padding:20px}
+    h1,h2,h3{margin:8px 0}
+    p.lead{color:var(--muted);margin:12px 0}
+    ul.jobs{columns:2;list-style:disc;padding-left:20px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr}ul.jobs{columns:1}}
+    footer{padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+    /* Simple page system */
+    section.page{display:none}
+    section.page.active{display:block}
+    .survey .row{margin:10px 0}
+    .btn{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;border:none;cursor:pointer}
+    .small{font-size:14px;color:var(--muted)}
+    .result{margin-top:12px;padding:12px;border-radius:8px;background:#fbfdff;border:1px solid #e6f0ff}
+    label{display:block;margin-bottom:6px}
+    input[type=radio]{margin-right:8px}
+    .roleplay .box{margin:10px 0;padding:12px;border-radius:8px;background:#fcfcff;border:1px solid #eef3ff}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Work and Professions</div>
+      <nav style="margin-left:18px">
+        <a href="#home" data-page="home" class="active">Басты бет</a>
+        <a href="#vocab" data-page="vocab">Job Vocabulary</a>
+        <a href="#desc" data-page="desc">Job Descriptions</a>
+        <a href="#survey" data-page="survey">Mini-Survey</a>
+        <a href="#roleplay" data-page="roleplay">Role-Play</a>
+        <a href="#grammar" data-page="grammar">Grammar</a>
+        <a href="#extra" data-page="extra">Extra Materials</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME -->
+    <section id="home" class="page active card">
+      <h1>Work and Professions</h1>
+      <h3>Learn about jobs, job descriptions, and discover which job suits you.</h3>
+      <p class="lead">Welcome to our site about Work and Professions!<br>
+      Here you will learn job vocabulary, read simple and clear job descriptions, take a mini-survey to find which job suits you, and practice English with role-play activities.<br>
+      This site is designed for English learners from A1 to B2 level.</p>
+
+      <div class="grid">
+        <div>
+          <h2>How to use this site</h2>
+          <ul>
+            <li>Go to <strong>Job Vocabulary</strong> to learn common job words (A1–A2).</li>
+            <li>Read short descriptions in <strong>Job Descriptions</strong> (A2–B1).</li>
+            <li>Try the <strong>Mini-Survey</strong> to get a suggested job.</li>
+            <li>Practice speaking in <strong>Role-Play</strong> (B1–B2).</li>
+            <li>Use <strong>Grammar</strong> for simple grammar help.</li>
+          </ul>
+          <p class="small">All texts are short and clear. They use simple words for learners.</p>
+        </div>
+        <aside>
+          <h3>Quick Links</h3>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <a class="btn" href="#survey" data-page="survey">Take the Mini-Survey</a>
+            <a class="btn" href="#vocab" data-page="vocab" style="background:#0b6cffcc">Learn Job Words</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VOCABULARY -->
+    <section id="vocab" class="page card">
+      <h1>Job Vocabulary (A1–A2)</h1>
+      <p class="lead">Here are the most common jobs in English. Look at the pictures, read the words, and practice.</p>
+
+      <div class="job-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;">
+        <!-- Mixed photos + illustrations -->
+        <div><img src="https://varthana.com/school/wp-content/uploads/2023/03/B223.jpg" alt="Teacher" style="width:100%;border-radius:10px"><p><strong>Teacher</strong></p></div>
+        <div><img src="https://s3-eu-west-1.amazonaws.com/intercare-web-public/wysiwyg-uploads%2F1698752331464-pexels-tessy-agbonome-18828741-min.jpg" alt="Doctor" style="width:100%;border-radius:10px"><p><strong>Doctor</strong></p></div>
+        <div><img src="https://onlinenursing.uic.edu/wp-content/uploads/sites/1100/2024/05/UIC-RN-BSN_What-is-a-BSN-1090x1090.jpg" alt="Nurse" style="width:100%;border-radius:10px"><p><strong>Nurse</strong></p></div>
+        <div><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/HH_Polizeihauptmeister_MZ.jpg" alt="Police officer" style="width:100%;border-radius:10px"><p><strong>Police officer</strong></p></div>
+        <div><img src="https://greatjobskc.org/wp-content/uploads/2024/05/AdobeStock_86124473-scaled.jpeg" alt="Firefighter" style="width:100%;border-radius:10px"><p><strong>Firefighter</strong></p></div>
+        <div><img src="https://www.upmenu.com/wp-content/uploads/2023/10/executive-chef-job-description-cover-photo-985x985.jpg" alt="Chef" style="width:100%;border-radius:10px"><p><strong>Chef</strong></p></div>
+        <div><img src="https://www.thewaitersacademy.com/wp-content/uploads/2020/03/Untitled-design-48.png" alt="Waiter" style="width:100%;border-radius:10px"><p><strong>Waiter</strong></p></div>
+        <div><img src="https://rahahome.com/wp-content/uploads/2022/11/2-min-scaled.jpg" alt="Driver" style="width:100%;border-radius:10px"><p><strong>Driver</strong></p></div>
+        <div><img src="https://associationoflearning.com/wp-content/uploads/2022/12/How-to-become-a-hairdresser.jpg" alt="Hairdresser" style="width:100%;border-radius:10px"><p><strong>Hairdresser</strong></p></div>
+        <div><img src="https://i0.wp.com/www.engineeringandleadership.com/wp-content/uploads/2019/02/Engineer.png?fit=975%2C651&ssl=1" alt="Engineer" style="width:100%;border-radius:10px"><p><strong>Engineer</strong></p></div>
+        <div><img src="https://img.hobbyfarms.com/wp-content/uploads/2018/04/12200636/real-farmers-stereotype-61386409.jpg" alt="Farmer" style="width:100%;border-radius:10px"><p><strong>Farmer</strong></p></div>
+        <div><img src="https://img.freepik.com/free-photo/young-happy-businesswoman-using-desktop-pc-while-working-office_637285-5143.jpg?semt=ais_hybrid&w=740&q=80" alt="Office worker" style="width:100%;border-radius:10px"><p><strong>Office worker</strong></p></div>
+      </div>
+
+      <h3 style="margin-top:22px">📌 Extra Vocabulary Task — Matching</h3>
+      <p>Tell about the jobs on the pictures. Example:</p>
+      <ul>
+        <li>1 — Teacher</li>
+        <li>2 — Doctor</li>
+        <li>3 — Chef</li>
+        <li>4 — Firefighter</li>
+        <li>5 — Nurse</li>
+        <li>6 — Police officer</li>
+        <li>7 — Engineer</li>
+        <li>8 — Hairdresser</li>
+        <li>9 — Waiter</li>
+        <li>10 — Businessman</li>
+      </ul>
+      <p>Write your answers: ____ , ____ , ____</p>
+    </section>
+
+    <!-- JOB DESCRIPTIONS -->
+    <section id="desc" class="page card">
+      <h1>Job Descriptions (A2–B1)</h1>
+      <p class="lead">Read short descriptions to understand what different workers do.</p>
+
+      <h3>Teacher</h3>
+      <p>A teacher helps students learn new things. They explain lessons, prepare materials, and check homework.</p>
+
+      <h3>Doctor</h3>
+      <p>A doctor examines patients, gives medical advice, and helps people stay healthy.</p>
+
+      <h3>Nurse</h3>
+      <p>A nurse takes care of patients, gives medicine, and helps doctors.</p>
+
+      <h3>Engineer</h3>
+      <p>An engineer designs, builds, and tests machines, roads, buildings, or technologies.</p>
+
+      <h3>Chef</h3>
+      <p>A chef cooks meals in a restaurant and creates new dishes.</p>
+
+      <h3>Police Officer</h3>
+      <p>A police officer protects people, controls traffic, and keeps the community safe.</p>
+
+      <h3>Firefighter</h3>
+      <p>A firefighter stops fires, rescues people, and helps during emergencies.</p>
+
+      <h3>Hairdresser</h3>
+      <p>A hairdresser cuts, washes, and styles hair.</p>
+    </section>
+
+    <!-- SURVEY -->
+    <section id="survey" class="page card survey">
+      <h1>Mini-Survey: "What job suits you?" (A2–B1)</h1>
+      <p class="lead">Answer the questions and check which job matches your personality.</p>
+
+      <form id="surveyForm">
+        <div class="row">
+          <label>1. Do you like working with people?</label>
+          <label><input type="radio" name="q1" value="people">Yes</label>
+          <label><input type="radio" name="q1" value="not_people">No</label>
+          <label><input type="radio" name="q1" value="sometimes">Sometimes</label>
+        </div>
+
+        <div class="row">
+          <label>2. Do you prefer working indoors or outdoors?</label>
+          <label><input type="radio" name="q2" value="indoors">Indoors</label>
+          <label><input type="radio" name="q2" value="outdoors">Outdoors</label>
+          <label><input type="radio" name="q2" value="both">Both</label>
+        </div>
+
+        <div class="row">
+          <label>3. What are your strengths?</label>
+          <label><input type="radio" name="q3" value="creativity">Creativity</label>
+          <label><input type="radio" name="q3" value="communication">Communication</label>
+          <label><input type="radio" name="q3" value="problem">Problem-solving</label>
+          <label><input type="radio" name="q3" value="physical">Physical activity</label>
+          <label><input type="radio" name="q3" value="organization">Organization</label>
+        </div>
+
+        <div class="row">
+          <label>4. Do you like helping others?</label>
+          <label><input type="radio" name="q4" value="help_yes">Yes</label>
+          <label><input type="radio" name="q4" value="help_no">No</label>
+        </div>
+
+        <div style="margin-top:14px">
+          <button type="button" class="btn" onclick="showResult()">Check result</button>
+        </div>
+      </form>
+
+      <div id="surveyResult" class="result" aria-live="polite" style="display:none"></div>
+
+      <script>
+        function showResult(){
+          const form = document.getElementById('surveyForm');
+          const data = new FormData(form);
+          const q1 = data.get('q1');
+          const q2 = data.get('q2');
+          const q3 = data.get('q3');
+          const q4 = data.get('q4');
+
+          // simple rules to decide results
+          const choices = [];
+          if(q4 === 'help_yes' || q1 === 'people') choices.push('Teacher', 'Nurse', 'Doctor');
+          if(q3 === 'creativity') choices.push('Chef', 'Designer', 'Hairdresser');
+          if(q2 === 'outdoors') choices.push('Farmer', 'Firefighter', 'Builder');
+          if(q3 === 'problem') choices.push('Engineer', 'IT specialist');
+          if(q3 === 'communication') choices.push('Shop assistant', 'Waiter');
+
+          const res = document.getElementById('surveyResult');
+          if(choices.length === 0){
+            res.style.display = 'block';
+            res.textContent = 'Please answer the questions. Choose one option for each question.';
+            return;
+          }
+
+          // make unique and limit suggestions
+          const unique = Array.from(new Set(choices)).slice(0,5);
+          res.style.display = 'block';
+          res.innerHTML = '<strong>Suggested jobs:</strong> ' + unique.join(', ') + '.\n\nChoose one to learn more in Job Descriptions.';
+        }
+      </script>
+
+    </section>
+
+    <!-- ROLE-PLAY -->
+    <section id="roleplay" class="page card roleplay">
+      <h1>Role-Play Activities (B1–B2)</h1>
+      <p class="lead">Choose a partner and act out the situations.</p>
+
+      <div class="box">
+        <h3>1. Job Interview</h3>
+        <p><strong>Interviewer:</strong></p>
+        <ul>
+          <li>Tell me about yourself.</li>
+          <li>Why do you want this job?</li>
+          <li>What are your strengths?</li>
+          <li>Do you have experience?</li>
+        </ul>
+        <p><strong>Applicant:</strong> Answer in 2–3 complete sentences.</p>
+      </div>
+
+      <div class="box">
+        <h3>2. Workplace Problem</h3>
+        <p><strong>Scenario:</strong> You are a waiter. A customer complains about their food.</p>
+        <p><strong>Waiter:</strong></p>
+        <ul>
+          <li>Apologize.</li>
+          <li>Offer a solution (new dish, discount, replacement).</li>
+        </ul>
+        <p><strong>Customer:</strong> Explain the problem politely.</p>
+      </div>
+
+      <div class="box">
+        <h3>3. Choosing a Job</h3>
+        <p>Two students discuss which job is better. Use these phrases:</p>
+        <ul>
+          <li>In my opinion…</li>
+          <li>I think…</li>
+          <li>I agree because…</li>
+          <li>I disagree because…</li>
+          <li>I prefer … because…</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GRAMMAR -->
+    <section id="grammar" class="page card">
+      <h1>Grammar Support (Optional)</h1>
+      <h3>Present Simple for Job Descriptions</h3>
+      <ul>
+        <li>A doctor helps people.</li>
+        <li>A teacher works at school.</li>
+        <li>A chef cooks food.</li>
+      </ul>
+
+      <h3>Modal Verbs for Skills</h3>
+      <ul>
+        <li>A nurse must be patient.</li>
+        <li>A firefighter must be brave.</li>
+        <li>A designer should be creative.</li>
+      </ul>
+    </section>
+
+    <!-- EXTRA -->
+    <section id="extra" class="page card">
+      <h1>Extra Materials</h1>
+      <p class="lead">Videos and extra tasks for practice.</p>
+
+      <h3>Videos</h3>
+      <p>(Insert YouTube videos)</p>
+      <ul>
+        <li>“Jobs and Occupations Vocabulary”</li>
+        <li>“Simple Job Descriptions for Beginners”</li>
+      </ul>
+
+      <h3>Tasks</h3>
+      <ul>
+        <li>Match jobs with pictures.</li>
+        <li>Write 5 sentences about your dream job.</li>
+        <li>Create your own job description.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container small">© Work and Professions — Simple site for English learners. Language level: A1–B2.</div>
+  </footer>
+
+  <script>
+    // Simple page router
+    const links = document.querySelectorAll('nav a, .btn[data-page]');
+    links.forEach(a => a.addEventListener('click', e => {
+      const page = a.getAttribute('data-page');
+      if(!page) return;
+      e.preventDefault();
+      document.querySelectorAll('section.page').forEach(s => s.classList.remove('active'));
+      const target = document.getElementById(page);
+      if(target) target.classList.add('active');
+      document.querySelectorAll('nav a').forEach(n => n.classList.remove('active'));
+      const navlink = document.querySelector('nav a[data-page="'+page+'"]');
+      if(navlink) navlink.classList.add('active');
+      window.location.hash = page;
+    }));
+
+    // open page from hash
+    function openFromHash(){
+      const h = location.hash.replace('#','');
+      if(!h) return;
+      const el = document.getElementById(h);
+      if(el){ document.querySelectorAll('section.page').forEach(s => s.classList.remove('active')); el.classList.add('active');
+        document.querySelectorAll('nav a').forEach(n => n.classList.remove('active'));
+        const navlink = document.querySelector('nav a[data-page="'+h+'"]'); if(navlink) navlink.classList.add('active'); }
+    }
+    window.addEventListener('load', openFromHash);
+  </script>
+</body>
+</html>
